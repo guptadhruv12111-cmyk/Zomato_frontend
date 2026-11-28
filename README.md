@@ -24,7 +24,7 @@ A front-end restaurant listing application inspired by Zomato, built using **HTM
 
 ## 📁 Project Structure
 
-
+```text
 Zomato_frontend/
 │
 ├── Images/
@@ -40,16 +40,23 @@ Zomato_frontend/
 ├── first.js
 ├── arrayData.json
 └── README.md
+```
 
-##⚙️How to Run Locally
+## ⚙️ How to Run Locally
 
 1. Clone this repository:
- git clone <repository-url>
+
+   ```bash
+   git clone <repository-url>
+   ```
 
 2. Navigate to the project directory:
-cd Zomato_frontend
-  
-3. Open index.html in your browser.
+
+   ```bash
+   cd Zomato_frontend
+   ```
+
+3. Open `index.html` in your browser.
 
 No additional dependencies or installation steps are required.
 
